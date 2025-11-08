@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>חיפוש רבש"צ לפי יישוב</title>
+  <style>
+    :root{
+      --bg:#f3f4f6;--card:#fff;--ink:#111827;--muted:#6b7280;
+      --border:#e5e7eb;--brand:#1f2937;--focus:#3b82f6
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Arial,sans-serif}
+    header{background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px}
+    .logo{height:40px;border-radius:8px}
+    h1{margin:0;font-size:18px}
+    .container{max-width:960px;margin:16px auto;background:var(--card);padding:16px;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+    #search{width:100%;padding:14px 16px;font-size:16px;border:1px solid var(--border);border-radius:12px;outline:0;transition:.2s}
+    #search:focus{border-color:var(--focus);box-shadow:0 0 0 3px rgba(59,130,246,.25)}
+    table{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px}
+    th{background:#f9fafb;text-align:right;padding:12px;color:#374151;border-bottom:2px solid var(--border)}
+    td{padding:12px;border-bottom:1px solid var(--border)}
+    tr:hover{background:#f3f4f6}
+    a{color:#1f6feb;text-decoration:none} a:hover{text-decoration:underline}
+    footer{text-align:center;padding:16px;color:var(--muted);font-size:14px}
+    @media (max-width:640px){
+      thead{display:none}
+      table,tbody,tr,td{display:block;width:100%}
+      tbody tr{border:1px solid var(--border);border-radius:12px;margin-bottom:8px;background:#fff}
+      tbody td{border:0;padding:10px 12px}
+      tbody td:nth-child(1)::before{content:"יישוב: ";font-weight:600}
+      tbody td:nth-child(2)::before{content:"רבש\"צ: ";font-weight:600}
+      tbody td:nth-child(3)::before{content:"טלפון: ";font-weight:600}
+      #search{font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" alt="לוגו טייסת 190"
+         src="https://upload.wikimedia.org/wikipedia/commons/e/e3/IAF_Squadron_190_3.png">
+    <h1>חיפוש רבש"צ לפי יישוב</h1>
+  </header>
+
+  <div class="container">
+    <input id="search" type="text" placeholder="הקלד שם יישוב לחיפוש...">
+    <table id="results">
+      <thead><tr><th>יישוב</th><th>שם הרבש"צ</th><th>טלפון</th></tr></thead>
+      <tbody id="data">
+        <!-- צפון -->
+        <tr><td>קריית שמונה</td><td>יוסי לוי</td><td>050-1234001</td></tr>
+        <tr><td>מטולה</td><td>אלון כהן</td><td>050-1234002</td></tr>
+        <tr><td>נהריה</td><td>ארז דנון</td><td>050-1234003</td></tr>
+        <tr><td>עכו</td><td>רועי אברהם</td><td>050-1234004</td></tr>
+        <tr><td>צפת</td><td>גיא ביטון</td><td>050-1234005</td></tr>
+        <tr><td>חצור הגלילית</td><td>שלומי פרץ</td><td>050-1234006</td></tr>
+        <tr><td>ראש פינה</td><td>דני ברוך</td><td>050-1234007</td></tr>
+        <tr><td>קצרין</td><td>עמית הרשקו</td><td>050-1234008</td></tr>
+        <tr><td>טבריה</td><td>אורן זיו</td><td>050-1234009</td></tr>
+        <tr><td>מגדל</td><td>תומר חדד</td><td>050-1234010</td></tr>
+        <tr><td>כפר תבור</td><td>רביב חזן</td><td>050-1234011</td></tr>
+        <tr><td>כרמיאל</td><td>תום הלוי</td><td>050-1234012</td></tr>
+        <tr><td>מעלות-תרשיחא</td><td>מתן שמעון</td><td>050-1234013</td></tr>
+        <tr><td>שלומי</td><td>ניר בוכריס</td><td>050-1234014</td></tr>
+        <tr><td>דלית אל-כרמל</td><td>עלי חלבי</td><td>050-1234015</td></tr>
+        <tr><td>עוספיא</td><td>פאיז קפח</td><td>050-1234016</td></tr>
+        <tr><td>שפרעם</td><td>איהאב אבו ראזק</td><td>050-1234017</td></tr>
+        <tr><td>יקנעם עילית</td><td>גדי קורן</td><td>050-1234018</td></tr>
+        <tr><td>יקנעם המושבה</td><td>איתי זהבי</td><td>050-1234019</td></tr>
+        <tr><td>נוף הגליל</td><td>יוגב עזרן</td><td>050-1234020</td></tr>
+        <tr><td>נצרת</td><td>ג'ורג' חורי</td><td>050-1234021</td></tr>
+        <tr><td>עפולה</td><td>שלומי אוחנה</td><td>050-1234022</td></tr>
+        <tr><td>בית שאן</td><td>עופר רז</td><td>050-1234023</td></tr>
+        <tr><td>חיפה</td><td>סער נבון</td><td>050-1234024</td></tr>
+        <tr><td>טירת כרמל</td><td>ברק אייל</td><td>050-1234025</td></tr>
+        <tr><td>זכרון יעקב</td><td>אלעד מנשה</td><td>050-1234026</td></tr>
+        <tr><td>דפנה</td><td>חיים טויטו</td><td>050-1234027</td></tr>
+        <tr><td>דן</td><td>רוני ברק</td><td>050-1234028</td></tr>
+        <tr><td>שניר</td><td>רועי נבון</td><td>050-1234029</td></tr>
+        <tr><td>מעין ברוך</td><td>שחר מלכה</td><td>050-1234030</td></tr>
+
+        <!-- יהודה ושומרון -->
+        <tr><td>אריאל</td><td>איתי בר</td><td>050-1234031</td></tr>
+        <tr><td>מעלה אדומים</td><td>מאור קרני</td><td>050-1234032</td></tr>
+        <tr><td>בית אל</td><td>יוחאי רוטמן</td><td>050-1234033</td></tr>
+        <tr><td>עפרה</td><td>נתנאל שבח</td><td>050-1234034</td></tr>
+        <tr><td>שילה</td><td>יונתן שלו</td><td>050-1234035</td></tr>
+        <tr><td>איתמר</td><td>עמיחי דביר</td><td>050-1234036</td></tr>
+        <tr><td>יצהר</td><td>הלל מור</td><td>050-1234037</td></tr>
+        <tr><td>קרני שומרון</td><td>עודד שמעוני</td><td>050-1234038</td></tr>
+        <tr><td>אלקנה</td><td>ליעד דגן</td><td>050-1234039</td></tr>
+        <tr><td>עמנואל</td><td>ברוך אמסלם</td><td>050-1234040</td></tr>
+        <tr><td>כפר אדומים</td><td>אביעד קמחי</td><td>050-1234041</td></tr>
+        <tr><td>גבעת זאב</td><td>שגיא הדר</td><td>050-1234042</td></tr>
+        <tr><td>מעלה שומרון</td><td>ליאור ברעם</td><td>050-1234043</td></tr>
+        <tr><td>נווה צוף (חלמיש)</td><td>אלעד צדיק</td><td>050-1234044</td></tr>
+        <tr><td>נילי</td><td>דביר צור</td><td>050-1234045</td></tr>
+        <tr><td>נעלה</td><td>רז בן-ציון</td><td>050-1234046</td></tr>
+        <tr><td>תקוע</td><td>בר אלישע</td><td>050-1234047</td></tr>
+        <tr><td>אפרת</td><td>ישי וייס</td><td>050-1234048</td></tr>
+        <tr><td>אלון שבות</td><td>אלקנה שלו</td><td>050-1234049</td></tr>
+        <tr><td>קריית ארבע</td><td>מוטי קצין</td><td>050-1234050</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>© 2025 כל הזכויות שמורות לניכט</footer>
+
+  <script>
+    // חיפוש
+    const search=document.getElementById("search"),rows=document.querySelectorAll("#data tr");
+    search.addEventListener("input",()=>{
+      const t=search.value.toLowerCase();
+      rows.forEach(r=>r.style.display=r.innerText.toLowerCase().includes(t)?"":"none");
+    });
+    // קישורי גוגל מפות
+    document.querySelectorAll("#data tr td:first-child").forEach(td=>{
+      const town=td.textContent.trim();
+      td.innerHTML=`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(town)}"
+                     target="_blank" rel="noopener">${town}</a>`;
+    });
+  // להפוך את עמודת הטלפון (עמודה 3) ללחיצה (tel:)
+    document.querySelectorAll('#data tr td:nth-child(3)').forEach(td => {
+        const display = td.textContent.trim();
+        const tel = display.replace(/[^+\d]/g, ''); // שומר ספרות ו+ בלבד
+        td.innerHTML = `<a href="tel:${tel}">${display}</a>`;
+    });
+</script>
+
+  </script>
+</body>
+</html>
